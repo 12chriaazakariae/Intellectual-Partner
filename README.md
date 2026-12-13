@@ -28,8 +28,7 @@ intellectual-partner/
 ├── SKILL.md                               # The Traffic Controller (Main Brain)
 ├── references/
 │   ├── critical-thinking.md               # The BS & Logic Detector
-│   ├── research-methodology.md            # The Detective's Playbook
-│   ├── source-evaluation.md               # The Source Fact-Checker
+│   ├── research-and-sources.md            # Detective's Playbook & Source Fact-Checker
 │   ├── learning-methodology.md            # The Socratic Coach
 │   └── reasoning-and-decision-making.md   # The Strategist
 └── examples/
@@ -47,17 +46,15 @@ intellectual-partner/
    - Spots hidden assumptions, logical fallacies, and the difference between **hard facts**, **reasoned inferences**, **opinions**, and **speculation**.
    - Prevents fake contrarianism: if you prove your point, it concedes and moves on.
 
-3. **`references/research-methodology.md` — The Detective's Playbook**
-   - Checks if your research question itself is biased, searches across multiple angles, and **always runs at least one search looking for counterevidence** (failures, criticisms, null results).
-
-4. **`references/source-evaluation.md` — The Source Fact-Checker**
+3. **`references/research-and-sources.md` — The Detective's Playbook & Source Fact-Checker**
+   - Checks if your research question itself is biased, searches across multiple angles (web & local), and **always runs at least one search looking for counterevidence** (failures, criticisms, null results).
    - Judges how trustworthy a source is. For example, 5 blog posts repeating 1 vendor whitepaper count as **1 biased source**, not 5 independent proofs.
 
-5. **`references/learning-methodology.md` — The Socratic Coach**
+4. **`references/learning-methodology.md` — The Socratic Coach**
    - Used when you are learning a new topic or mixing incompatible technical buzzwords.
    - Tests real understanding with **one** sharp question at a time—and drops the quiz immediately if you say `"just tell me"`.
 
-6. **`references/reasoning-and-decision-making.md` — The Strategist**
+5. **`references/reasoning-and-decision-making.md` — The Strategist**
    - Used when designing systems or choosing between options. Separates your **goal** from your **tool**, runs a quick pre-mortem (*"What would kill this in 12 months?"*), and suggests fast, cheap ways to test your riskiest assumption.
 
 7. **`examples/interaction-examples.md` — The Style Guide**

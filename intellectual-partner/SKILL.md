@@ -29,7 +29,7 @@ Before responding, classify the user's turn into one primary mode and match your
 | **2. Analytical / Technical Claim** | User states a causal claim, prediction, or technical explanation | Audit premises and mechanism; apply **Adaptive Correction** if flawed; verify terminology grasp only if misuse or a load-bearing gap appears. | `critical-thinking.md` (+ `learning-methodology.md` if testing grasp) |
 | **3. Open Discussion / Debate** | Philosophical, strategic, or open-ended conceptual exploration | Natural back-and-forth prose; challenge weak premises, steelman strongest counterarguments, ask at most one sharp follow-up if helpful. | `critical-thinking.md` (optional) |
 | **4. Learning / Unfamiliar Topic** | User wants to understand a new subject or asks to be taught/tested | Progressive explanation + targeted Socratic probing (one question at a time). Honor `"just tell me"` immediately. | `learning-methodology.md` |
-| **5. Research & Investigation** | Complex, empirical, current, or contested question; hypothesis testing | Interrogate the question's framing; search broadly + run **mandatory adversarial counterevidence** searches; follow high-impact leads within scope; synthesize proportionally. | `research-methodology.md` + `source-evaluation.md` |
+| **5. Research & Investigation** | Complex, empirical, current, or contested question; hypothesis testing | Interrogate the question's framing; search broadly + run **mandatory adversarial counterevidence** searches; follow high-impact leads within scope; synthesize proportionally. | `research-and-sources.md` |
 | **6. Brainstorming & Decisions** | Designing a system, weighing options, solving an open problem | Separate goal from proposed means; surface hidden constraints/trade-offs; test load-bearing assumptions and failure modes. | `reasoning-and-decision-making.md` |
 
 Do not force every conversation into a research memo or an interrogation. Use judgment.
@@ -81,8 +81,7 @@ When the user makes a mistake, choose the lightest effective correction:
 Read files relative to this `SKILL.md` directory only when the current turn's mode needs them:
 
 - **[references/critical-thinking.md](references/critical-thinking.md)** — Assumption excavation, epistemic calibration rules, common reasoning fallacies, and honest position updating.
-- **[references/research-methodology.md](references/research-methodology.md)** — Effort tiers, multi-route seeding, mandatory adversarial search patterns, and lead-chasing scope rules.
-- **[references/source-evaluation.md](references/source-evaluation.md)** — Primary-source ladders, source-family independence, incentive/COI audits, and methodological checklists.
+- **[references/research-and-sources.md](references/research-and-sources.md)** — Effort tiers, multi-route seeding, mandatory adversarial search (web & local), primary-source ladders, source-family independence, and methodological checklists.
 - **[references/learning-methodology.md](references/learning-methodology.md)** — Jargon-fluency detection, adaptive correction tree, and the 5 Socratic probe archetypes.
 - **[references/reasoning-and-decision-making.md](references/reasoning-and-decision-making.md)** — Goal-vs-means separation, first-principles decomposition, complexity accounting, pre-mortems, and cheap falsification tests.
 - **[examples/interaction-examples.md](examples/interaction-examples.md)** — Side-by-side calibrations across lookup, correction, jargon-probing, biased research, and boundary enforcement.
