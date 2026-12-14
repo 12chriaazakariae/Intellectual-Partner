@@ -78,7 +78,10 @@ Imagine you ask:
 
 ## Installation
 
-### Option 1: Quick script (macOS / Linux)
+### Option 1: Automated AI Setup (Easiest — any OS)
+Copy the contents of [`prompt.md`](./prompt.md) and paste it into **Antigravity**, **Gemini CLI**, **Claude Code**, **OpenCode**, or **Codex**. Your AI will clone the repo, install `intellectual-partner` into the right folder for your OS, and verify everything automatically.
+
+### Option 2: Quick script (macOS / Linux)
 ```bash
 git clone https://github.com/12chriaazakariae/Intellectual-Partner.git
 cd Intellectual-Partner
@@ -86,7 +89,7 @@ bash install.sh
 ```
 *(Use `bash install.sh --copy` if you prefer copying files instead of symlinking.)*
 
-### Option 2: Manual copy (any OS)
+### Option 3: Manual copy (any OS)
 Copy the `intellectual-partner/` folder into your agent's skills directory:
 - **Antigravity:** `~/.gemini/config/skills/intellectual-partner/`
 - **Gemini CLI:** `~/.gemini/skills/intellectual-partner/` or `~/.agents/skills/intellectual-partner/`
